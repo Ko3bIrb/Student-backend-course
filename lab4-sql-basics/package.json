@@ -1,0 +1,18 @@
+{
+  "name": "lab4-sql-basics",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Лабораторная работа № 4. Основы SQL и работа с SQLite",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "example": "node example.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "better-sqlite3": "13.2.0"
+  }
+}
